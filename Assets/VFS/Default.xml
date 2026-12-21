@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VFSDisk Name="Default">
+  <Elements>
+    <Item Depth="0" Type="Disk" Name="Default" />
+    <Item Depth="1" Type="VirtualFolder" Name="Hotfix" />
+    <Item Depth="2" Type="RawFile" Guid="2f19ef5ac9c8e754fab1411d0d57bcea" />
+    <Item Depth="1" Type="VirtualFolder" Name="MockProject" />
+    <Item Depth="2" Type="Scene" Guid="c28a32965c1c1a64d9e77d44f537f676" />
+    <Item Depth="2" Type="Asset" Guid="8f15d1d7af4b69841bac3846059bb501" />
+  </Elements>
+</VFSDisk>

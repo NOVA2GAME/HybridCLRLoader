@@ -1,0 +1,21 @@
+{
+  "name": "cn.nova2.hybridclr-loader",
+  "version": "1.0.0",
+  "displayName": "Nova HybridCLR Loader",
+  "description": "面向 Unity 2022.3 LTS + HybridCLR 10.0 + Nova VirtualFileSystem 的零侵入热更新引导层：AOT 补充元数据随包单文件无人值守加载，热更程序集打包为单文件由 VFS 统一管理，内置 3 页签防呆工程工作台。",
+  "unity": "2022.3",
+  "keywords": [
+    "hybridclr",
+    "hotfix",
+    "bootstrap",
+    "loader",
+    "vfs",
+    "unitask"
+  ],
+  "author": {
+    "name": "zsj",
+    "email": "76717757@qq.com",
+    "url": "https://www.nova2.cn"
+  },
+  "dependencies": {}
+}

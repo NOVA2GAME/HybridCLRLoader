@@ -1,0 +1,22 @@
+{
+    "name": "Nova.HybridCLRLoader.Editor",
+    "rootNamespace": "Nova.HybridCLRLoader.Editor",
+    "references": [
+        "Nova.HybridCLRLoader",
+        "Nova.VirtualFileSystem",
+        "HybridCLR.Runtime",
+        "HybridCLR.Editor",
+        "UniTask"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

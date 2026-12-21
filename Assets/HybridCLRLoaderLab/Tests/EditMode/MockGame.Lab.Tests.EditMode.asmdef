@@ -1,0 +1,26 @@
+{
+    "name": "MockGame.Lab.Tests.EditMode",
+    "rootNamespace": "MockGame.Lab.Tests.EditMode",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Nova.HybridCLRLoader",
+        "Nova.HybridCLRLoader.Editor",
+        "Nova.VirtualFileSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
